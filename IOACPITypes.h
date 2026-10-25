@@ -68,7 +68,8 @@ enum {
     kIOACPIAddressSpaceIDIPMI               = 7,
     kIOACPIAddressSpaceIDGPIO               = 8,
     kIOACPIAddressSpaceIDSerialBus          = 9,
-    kIOACPIAddressSpaceIDPCC                = 10
+    kIOACPIAddressSpaceIDPCC                = 10,
+    kIOACPIAddressSpaceIDPRM                = 11
 };
 
 /*
